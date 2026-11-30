@@ -3,7 +3,6 @@
 # Módulos = vértices | Conexões = arestas | Peso = distância em metros
 # As importações de pandas e dijkstra foram removidas: não são necessárias.
 
-
 modulos = {
     "Habitação": {"consumo": 120, "prioridade": "Alta", "capacidade": "30 kWh", "comunicacao": "Média", "status": "Ativo"},
     "Suporte Médico": {"consumo": 75, "prioridade": "Crítica", "capacidade": "40 kWh", "comunicacao": "Alta", "status": "Ativo"},
@@ -14,7 +13,6 @@ modulos = {
     "Laboratório": {"consumo": 85, "prioridade": "Média", "capacidade": "35 amostras", "comunicacao": "Média", "status": "Ativo"},
     "Comunicação": {"consumo": 60, "prioridade": "Alta", "capacidade": "15 GB", "comunicacao": "Muito Alta", "status": "Ativo"},
 }
-
 
 # Tupla: (origem, destino, peso)
 # Peso = distância em metros entre os módulos
@@ -34,7 +32,6 @@ arestas = [
     ("Laboratório", "Comunicação", 28),
 ]
 
-
 # --------------------------------------------------
 # Função de apoio: monta a lista de vizinhos
 # --------------------------------------------------
@@ -48,7 +45,6 @@ def construir_vizinhos(lista_arestas):
         vizinhos[origem].append((destino, peso))
         vizinhos[destino].append((origem, peso))
     return vizinhos
-
 
 # --------------------------------------------------
 # 1 - Visualizar a rede
@@ -67,7 +63,6 @@ def visualizar_colonia():
     # Extra que conta ponto: mostra o consumo total
     total = sum(dados['consumo'] for dados in modulos.values())
     print(f"\nConsumo total da colônia: {total} kWh/dia")
-
 
 # --------------------------------------------------
 # 2 - Consultar um módulo
@@ -110,7 +105,6 @@ def consultar_modulo():
         print("Conexões:")
         for vizinho, peso in vizinhos[nome_escolhido]:
             print(f"  -> {vizinho} ({peso}m)")
-
 
 # --------------------------------------------------
 # 3 - Dijkstra: caminho mínimo
@@ -209,7 +203,6 @@ def caminho_minimo():
     perda = k * custo
     print(f"Perda estimada: {perda:.2f} kWh")
 
-
 # --------------------------------------------------
 # 4 - BFS e DFS: explorar a rede
 # --------------------------------------------------
@@ -286,7 +279,6 @@ def explorar():
     if opcao not in ["1", "2", "3"]:
         print("Opção inválida!")
 
-
 # --------------------------------------------------
 # 5 - Simular falha de módulo
 # --------------------------------------------------
@@ -344,7 +336,6 @@ def simular_falha():
 
     print(f"Módulos afetados: {len(isolados) + 1} de {len(modulos)}")
     print("Simulação encerrada. Dados originais preservados.")
-
 
 # --------------------------------------------------
 # 6 - Simular consumo e eficiência
@@ -459,7 +450,6 @@ def simular_consumo():
     print("\nRecomendação: reduzir desperdícios e priorizar módulos essenciais.")
     print("Cada simulação representa um dia independente.")
 
-
 # --------------------------------------------------
 # 7 - Matriz de adjacência
 # --------------------------------------------------
@@ -494,7 +484,6 @@ def matriz_adjacencia():
         print()
 
     return matriz
-
 
 # --------------------------------------------------
 # 8 - Detectar conexões críticas
@@ -536,7 +525,6 @@ def conexoes_criticas():
             print(f" - {falha}: {total_original - 1 - len(acessiveis)} módulo(s) isolado(s)")
 
     return criticas
-
 
 # --------------------------------------------------
 # 9 - Gerar mapa visual da rede
@@ -582,7 +570,6 @@ def gerar_mapa():
     print("\nMapa gerado: mapa_colonia.svg")
     print("Abra o arquivo no navegador para visualizar a rede.")
 
-
 # --------------------------------------------------
 # 10 - Modelagem matemática e sustentabilidade
 # --------------------------------------------------
@@ -622,7 +609,6 @@ def modelagem_esg():
     print("Expansão: criar uma rota redundante entre o gerador e o setor de oxigênio.")
     print("Revisar capacidade da fonte, armazenamento e conexões antes de expandir.")
     print("Registrar as decisões de distribuição e validar os dados antes de agir.")
-
 
 # --------------------------------------------------
 # Menu principal
