@@ -13,7 +13,7 @@
 | Nicolas França | Ciência da Computação |
 | Henrique Floriano Alcantara | Ciência da Computação |
 
-## 1. Sobre o projeto
+## Sobre o projeto
 
 O SIGIC é um sistema desenvolvido em Python para representar e analisar a infraestrutura de uma colônia em Marte, denominada Aurora Siger.
 
@@ -21,7 +21,7 @@ O projeto utiliza conceitos de estruturas de dados, teoria dos grafos, algoritmo
 
 O sistema permite analisar conexões entre módulos, calcular rotas, simular falhas e avaliar o consumo e a distribuição de energia.
 
-## 2. Objetivos
+## Objetivos
 
 - Representar a infraestrutura da colônia por meio de um grafo.
 - Identificar caminhos entre os módulos.
@@ -32,7 +32,7 @@ O sistema permite analisar conexões entre módulos, calcular rotas, simular fal
 - Representar visualmente a rede.
 - Aplicar conceitos matemáticos e de sustentabilidade (ESG).
 
-## 3. Estrutura da infraestrutura
+## Estrutura da infraestrutura
 
 A rede é composta por oito módulos:
 
@@ -49,7 +49,7 @@ A rede é composta por oito módulos:
 
 As conexões entre os módulos são representadas por arestas ponderadas, nas quais os pesos indicam as distâncias em metros.
 
-## 4. Funcionalidades
+## Funcionalidades
 
 1. **Visualização da rede:** apresenta os módulos e suas conexões.
 2. **Consulta de módulos:** permite consultar informações individuais da infraestrutura.
@@ -63,7 +63,7 @@ As conexões entre os módulos são representadas por arestas ponderadas, nas qu
 10. **Mapa visual:** apresenta uma representação gráfica da infraestrutura.
 11. **Modelagem matemática e ESG:** aplica cálculos relacionados à eficiência energética e sustentabilidade.
 
-## 5. Conceitos computacionais utilizados
+## Conceitos computacionais utilizados
 
 - Linguagem Python.
 - Estruturas de dados: dicionários, listas e tuplas.
@@ -75,7 +75,7 @@ As conexões entre os módulos são representadas por arestas ponderadas, nas qu
 - Matriz de adjacência.
 - Modelagem matemática.
 
-## 6. Modelagem matemática e eficiência energética
+## Modelagem matemática e eficiência energética
 
 O projeto utiliza um modelo simplificado para representar as perdas de energia em função da distância.
 
@@ -95,7 +95,7 @@ Para a simulação, foi adotado o coeficiente:
 
 Esse coeficiente é utilizado exclusivamente para fins acadêmicos e didáticos, não representando parâmetros reais de engenharia.
 
-## 7. Sustentabilidade e ESG
+## Sustentabilidade e ESG
 
 A proposta considera aspectos relacionados à sustentabilidade:
 
@@ -105,7 +105,7 @@ A proposta considera aspectos relacionados à sustentabilidade:
 - Continuidade dos serviços de infraestrutura.
 - Identificação de vulnerabilidades da rede.
 
-## 8. Como executar
+## Como executar
 
 1. Instale o Python 3.
 2. Baixe ou clone este repositório.
@@ -118,7 +118,11 @@ python sigic_fase4.py
 
 O nome do arquivo deve corresponder ao arquivo Python efetivamente disponibilizado no repositório.
 
-## 9. Considerações finais
+## Vídeo de apresentação
+
+[Link do vídeo no YouTube (não listado)]()
+
+## Considerações finais
 
 O SIGIC demonstra a aplicação prática de conceitos fundamentais da Ciência da Computação em um cenário hipotético de infraestrutura espacial.
 
