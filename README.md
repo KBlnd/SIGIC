@@ -4,6 +4,15 @@
 
 **Projeto acadêmico — FIAP | Ciência da Computação**
 
+## Integrantes
+
+| Integrante | Curso |
+| --- | --- |
+| Katia Regina Bispo | Ciência da Computação |
+| Yago Souza Araujo | Ciência da Computação |
+| Nicolas França | Ciência da Computação |
+| Henrique Floriano Alcantara | Ciência da Computação |
+
 ## 1. Sobre o projeto
 
 O SIGIC é um sistema desenvolvido em Python para representar e analisar a infraestrutura de uma colônia em Marte, denominada Aurora Siger.
