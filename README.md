@@ -126,7 +126,7 @@ O nome do arquivo deve corresponder ao arquivo Python efetivamente disponibiliza
 
 O SIGIC demonstra a aplicação prática de conceitos fundamentais da Ciência da Computação em um cenário hipotético de infraestrutura espacial.
 
-Por meio de algoritmos, estruturas de dados e modelagem matemática, o projeto busca representar desafios de conectividade, eficiência energética e continuidade operacional em uma colônia simulada em Marte
+Por meio de algoritmos, estruturas de dados e modelagem matemática, o projeto busca representar desafios de conectividade, eficiência energética e continuidade operacional em uma colônia simulada em Marte.
 
 ---
 
