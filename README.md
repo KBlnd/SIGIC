@@ -6,13 +6,12 @@
 
 ## Integrantes
 
-| Integrante | RM | Curso |
-| --- | --- |
+| Integrantes | RM | Curso |
+|---|---|---|
+| Henrique Floriano Alcantara | 575651 | Ciência da Computação |
+| Nicolas França | 575343 | Ciência da Computação |
 | Katia Regina Bispo | 576044 | Ciência da Computação |
 | Yago Souza Araujo | 575200 | Ciência da Computação |
-| Nicolas França | 575343 | Ciência da Computação |
-| Henrique Floriano Alcantara | 575651 | Ciência da Computação |
-
 ## Sobre o projeto
 
 O SIGIC é um sistema desenvolvido em Python para representar e analisar a infraestrutura de uma colônia em Marte, denominada Aurora Siger.
