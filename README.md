@@ -7,7 +7,7 @@
 ## Integrantes
 
 | Integrante | RM | | Curso |
-| --- | --- | | --- |
+| --- | --- |
 | Katia Regina Bispo | 576044 | Ciência da Computação |
 | Yago Souza Araujo | 575200 | Ciência da Computação |
 | Nicolas França | 575343 | Ciência da Computação |
