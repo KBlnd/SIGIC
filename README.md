@@ -6,7 +6,7 @@
 
 ## Integrantes
 
-| Integrante | RM | | Curso |
+| Integrante | RM | Curso |
 | --- | --- |
 | Katia Regina Bispo | 576044 | Ciência da Computação |
 | Yago Souza Araujo | 575200 | Ciência da Computação |
