@@ -6,12 +6,12 @@
 
 ## Integrantes
 
-| Integrante | Curso |
-| --- | --- |
-| Katia Regina Bispo | Ciência da Computação |
-| Yago Souza Araujo | Ciência da Computação |
-| Nicolas França | Ciência da Computação |
-| Henrique Floriano Alcantara | Ciência da Computação |
+| Integrante | RM | | Curso |
+| --- | --- | | --- |
+| Katia Regina Bispo | 576044 | Ciência da Computação |
+| Yago Souza Araujo | 575200 | Ciência da Computação |
+| Nicolas França | 575343 | Ciência da Computação |
+| Henrique Floriano Alcantara | 575651 | Ciência da Computação |
 
 ## Sobre o projeto
 
